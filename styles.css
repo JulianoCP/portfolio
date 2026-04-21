@@ -586,6 +586,31 @@ a:hover {
   word-break: break-word;
 }
 
+.site-credit {
+  position: fixed;
+  right: 1rem;
+  bottom: 0.9rem;
+  z-index: 4;
+  margin: 0;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(11, 13, 18, 0.62);
+  backdrop-filter: blur(8px);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.site-credit a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.site-credit a:hover {
+  color: var(--text-subtle);
+}
+
 @media (max-width: 1024px) {
   .layout {
     grid-template-columns: 1fr;
@@ -611,6 +636,12 @@ a:hover {
   .layout {
     margin: 1rem auto;
     padding: 0 0.65rem;
+  }
+
+  .site-credit {
+    position: static;
+    width: fit-content;
+    margin: 0.6rem auto 1rem;
   }
 
   .content {
